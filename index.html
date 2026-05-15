@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daiji Liu — Data Engineering</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <div class="nav-inner">
+            <span class="nav-name">Daiji Liu</span>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section id="hero">
+        <div class="hero-content">
+            <p class="hero-tag">Math @ University of Waterloo</p>
+            <h1>Daiji Liu</h1>
+            <p class="hero-sub">Aspiring Data Engineer &nbsp;·&nbsp; Applied Mathematics &amp; Machine Learning</p>
+            <div class="hero-links">
+                <a href="https://github.com/daiji-liu23" target="_blank">GitHub</a>
+                <a href="https://linkedin.com/in/daiji-liu" target="_blank">LinkedIn</a>
+                <a href="mailto:d56liu@uwaterloo.ca">Email</a>
+                <a href="Daiji_Liu_Resume2.pdf" download>Resume</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about">
+        <div class="container">
+            <h2>About</h2>
+            <p class="about-text">I'm a Mathematics student at the University of Waterloo specializing in Applied Mathematics, Machine Learning &amp; Scientific Computing. I'm targeting data engineering roles where I can apply my background in Python, SQL, and pipeline development to build reliable, scalable data systems.</p>
+            <div class="edu-block">
+                <div class="edu-header">
+                    <div>
+                        <strong>University of Waterloo</strong>
+                        <span class="edu-degree">B.Math — Applied Mathematics, Machine Learning &amp; Scientific Computing</span>
+                    </div>
+                    <span class="date">Sep 2024 – May 2029 · Waterloo, ON</span>
+                </div>
+                <p class="edu-courses">Relevant Coursework: Data Structures and Algorithms &nbsp;·&nbsp; Linear Algebra 2 &nbsp;·&nbsp; Elementary Algorithm Design and Data Abstraction</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience">
+        <div class="container">
+            <h2>Experience</h2>
+            <div class="card">
+                <div class="card-header">
+                    <div>
+                        <h3>Data Engineer Co-op</h3>
+                        <p class="company">Education Quality and Accountability Office (EQAO)</p>
+                    </div>
+                    <span class="date">Sept – Dec 2025 · Toronto, ON</span>
+                </div>
+                <ul>
+                    <li>Designed and automated data validation pipelines in Python to reconcile <strong>7,000+ CSV files</strong> against SQL Server tables supporting province-wide student assessment reporting.</li>
+                    <li>Built reusable validation frameworks using pandas, pyodbc, and SQL, detecting schema mismatches, missing records, suppression violations, and value inconsistencies across datasets with <strong>100K+ rows per file</strong>.</li>
+                    <li>Implemented row-level and aggregate consistency checks, reducing manual QA effort by <strong>70%+</strong>.</li>
+                    <li>Generated automated Excel QA reports accelerating issue identification and resolution for internal analysts and stakeholders.</li>
+                    <li>Scaled validation scripts across multiple grades (3, 9, 10) and <strong>20+ questionnaire variants</strong>, ensuring repeatable, auditable data quality workflows.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <div class="container">
+            <h2>Projects</h2>
+            <div class="projects-grid">
+
+                <div class="card">
+                    <div class="card-header">
+                        <h3>NBA Fantasy Basketball Analytics Tool</h3>
+                    </div>
+                    <p class="tech-stack">Python · Pandas · NumPy · SciPy · REST APIs</p>
+                    <ul>
+                        <li>Engineered an end-to-end data pipeline ingesting live NBA player statistics via REST API, transforming raw game logs into per-game averages across 6 performance metrics for <strong>500+ players</strong>.</li>
+                        <li>Designed a player valuation model applying weighted scoring and Z-score normalization to rank players by fantasy value, enabling statistically grounded comparisons across heterogeneous stat categories.</li>
+                        <li>Built a snake draft simulator with configurable league parameters, implementing ADP-based opponent modeling to optimize draft recommendations in real time.</li>
+                        <li>Developed a trade analysis engine using cumulative normal distribution (SciPy) to quantify category-level win probability shifts and identify mutually beneficial trades.</li>
+                    </ul>
+                    <a href="https://github.com/daiji-liu23" target="_blank" class="project-link">View on GitHub →</a>
+                </div>
+
+                <div class="card">
+                    <div class="card-header">
+                        <h3>Province-Wide Student Assessment Data Validation System</h3>
+                    </div>
+                    <p class="tech-stack">Python · SQL · Pandas</p>
+                    <ul>
+                        <li>Designed a scalable data validation framework to reconcile large CSV datasets against relational SQL schemas using declarative configuration files.</li>
+                        <li>Implemented schema, row-level, and aggregate checks including record counts, null detection, value mismatches, and suppression logic across datasets exceeding <strong>100K+ rows per file</strong>.</li>
+                        <li>Generated structured QA artifacts including automated Excel reports and execution logs to support auditing, debugging, and downstream analysis.</li>
+                    </ul>
+                    <a href="https://github.com/daiji-liu23" target="_blank" class="project-link">View on GitHub →</a>
+                </div>
+
+                <div class="card">
+                    <div class="card-header">
+                        <h3>Local Business Web Presence Scraper</h3>
+                    </div>
+                    <p class="tech-stack">Python · Google Places API · Pandas</p>
+                    <ul>
+                        <li>Engineered a data collection pipeline using the Google Places API to scrape and aggregate business listings by location, extracting name, address, category, and web presence data for <strong>500+ businesses</strong>.</li>
+                        <li>Implemented automated website validation logic to detect businesses with no online presence, enabling targeted cold outreach for web development sales prospecting.</li>
+                        <li>Exported structured business data to formatted Excel reports, supporting lead generation workflows for a personal web development business serving local clients.</li>
+                    </ul>
+                    <a href="https://github.com/daiji-liu23" target="_blank" class="project-link">View on GitHub →</a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="skills">
+        <div class="container">
+            <h2>Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-group">
+                    <h4>Programming Languages</h4>
+                    <div class="tags">
+                        <span>Python</span><span>C/C++</span><span>MATLAB</span><span>SQL</span>
+                    </div>
+                </div>
+                <div class="skill-group">
+                    <h4>Libraries &amp; Frameworks</h4>
+                    <div class="tags">
+                        <span>Pandas</span><span>NumPy</span><span>SciPy</span><span>Scikit-learn</span>
+                        <span>PyTorch</span><span>TensorFlow</span><span>OpenCV</span><span>Matplotlib</span>
+                    </div>
+                </div>
+                <div class="skill-group">
+                    <h4>Tools &amp; Platforms</h4>
+                    <div class="tags">
+                        <span>SQL Server</span><span>REST APIs</span><span>Git</span><span>Excel</span><span>pyodbc</span>
+                    </div>
+                </div>
+                <div class="skill-group">
+                    <h4>Languages</h4>
+                    <div class="tags">
+                        <span>English (IELTS 8.0)</span><span>Mandarin (Native)</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="container">
+            <h2>Contact</h2>
+            <p class="contact-text">Open to data engineering internships and co-op opportunities.</p>
+            <div class="contact-links">
+                <a href="mailto:d56liu@uwaterloo.ca">d56liu@uwaterloo.ca</a>
+                <a href="https://linkedin.com/in/daiji-liu" target="_blank">LinkedIn</a>
+                <a href="https://github.com/daiji-liu23" target="_blank">GitHub</a>
+                <a href="Daiji_Liu_Resume2.pdf" download>Download Resume</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>Daiji Liu · 2025</p>
+    </footer>
+
+</body>
+</html>
